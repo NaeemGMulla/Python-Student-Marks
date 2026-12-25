@@ -1,0 +1,7 @@
+STUDENT DATA CLEANING REPORT
+----------------------------
+Valid students: 3
+Skipped rows: 3
+Average marks: 84.33
+Highest marks: 90
+Lowest marks: 78
